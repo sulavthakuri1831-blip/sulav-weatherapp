@@ -1,0 +1,111 @@
+<!-- 
+=======================================
+    weather.html - Prototype 2
+    Sulav Singh Thakuri
+=======================================
+-->
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="Sulav Singh Thakuri" />
+    <meta name="description" content="Live weather app with PHP backend, MySQL database, forecast and history — Prototype 2" />
+    <meta name="keywords" content="weather application prototype 2" />
+    <title>Chronos Weather - Prototype 2</title>
+    <link rel="stylesheet" href="2642256_SulavSinghThakuri_weather.css" />
+  </head>
+  <body>
+
+    <div class="container">
+
+      <h1>🌤 Chronos Weather 🌤</h1>
+
+      <!-- Search bar -->
+      <div class="search">
+        <input type="text" id="searchInput" placeholder="Enter City name..." />
+        <button id="searchBtn">Search</button>
+      </div>
+
+      <!-- Error message -->
+      <div class="error-msg" id="errorMsg">
+        City not found. Please check the name and try again.
+      </div>
+
+      <!-- Cache badge — tells user if data came from DB cache or live API -->
+      <div class="source-badge" id="sourceBadge"></div>
+
+      <!-- ===================== MAIN WEATHER CARD ===================== -->
+      <div class="card" id="weatherCard">
+        <div class="card-top">
+          <div>
+            <div class="city-name" id="cityName">-</div>
+            <div class="date-str" id="dateStr">-</div>
+            <div class="time-str" id="timeStr">-</div>
+          </div>
+          <div class="weather-icon-wrap">
+            <img src="" id="weatherIcon" alt="weather icon" />
+            <div class="condition-main" id="conditionMain">-</div>
+            <div class="condition-desc" id="conditionDesc">-</div>
+          </div>
+        </div>
+
+        <div class="temp-display" id="tempDisplay">-<span>°C</span></div>
+        <div class="feels-like" id="feelsLike">Feels like -°C</div>
+
+        <div class="stats-grid">
+          <div class="stat">
+            <div class="stat-label">Pressure</div>
+            <div class="stat-value" id="pressure">-</div>
+            <div class="stat-unit">hpa</div>
+          </div>
+          <div class="stat">
+            <div class="stat-label">Humidity</div>
+            <div class="stat-value" id="humidity">-</div>
+            <div class="stat-unit">%</div>
+          </div>
+          <div class="stat">
+            <div class="stat-label">Wind Speed</div>
+            <div class="stat-value" id="windSpeed">-</div>
+            <div class="stat-unit">m/s</div>
+          </div>
+          <div class="stat">
+            <div class="stat-label">Wind Direction</div>
+            <div class="wind-row">
+              <span class="wind-arrow" id="windArrow">➤</span>
+              <div>
+                <div class="stat-value" id="windDeg">-</div>
+                <div class="stat-unit">degrees</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div><!-- end .card -->
+
+
+      <!-- FORECAST-->
+      <div class="forecast-section" id="forecastSection">
+        <h2 class="section-title">5-Day Forecast</h2>
+        <div class="forecast-row" id="forecastRow">
+          <!-- JS fills these in -->
+        </div>
+      </div>
+
+      
+
+      <!-- PAST RECORDS (HISTORY) -->
+      <div class="history-section" id="historySection">
+        <h2 class="section-title">Past 7-Days' Records</h2>
+        <div class="history-list" id="historyList">
+          <!-- JS fills these in -->
+        </div>
+      </div>
+
+      <footer><b>Data from OpenWeatherMap &copy; Sulav Singh Thakuri</b></footer>
+
+    </div><!-- end .container -->
+
+    <script src="2642256_SulavSinghThakuri_weather.js"></script>
+  </body>
+</html>
